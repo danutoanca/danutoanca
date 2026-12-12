@@ -5,8 +5,8 @@ directing AI agents and holding the result to a strict release process.
 
 **What I work on**
 
-- **[Clawbit](https://clawbit.ro)**: an AI automation agency built on the OpenClaw framework, and
-  an online store running on Shopify Hydrogen and Oxygen. A team of agents handles supplier checks,
+- **[Clawbit](https://clawbit.ro)**: an online marketplace for gadgets, electronics and smart home
+  products, running on Shopify Hydrogen and Oxygen. A team of agents handles supplier checks,
   reporting and ad operations; I design the agents and verify their output.
 - **[Verascene](https://verascene.ai)**: a custom AI studio for brands. It produces video ads around a
   brand's own AI creator, sets and voice, from selfie style UGC to cinematic camera work.
